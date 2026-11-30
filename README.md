@@ -1,4 +1,4 @@
-# dsh-claude-like-ui
+# dsh-claude-like-ui（暂停更新）
 
 中文 | [English](README-en.md)
 
