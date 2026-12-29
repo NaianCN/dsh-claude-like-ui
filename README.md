@@ -113,4 +113,4 @@ git clone https://github.com/NaianCN/dsh-claude-like-ui.git
 
 ## 许可
 
-MIT
+[MIT + No Capture 1.1 (MITNC-1.1)](LICENSE)

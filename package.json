@@ -34,7 +34,7 @@
   "keywords": [
     "dsh-plugin"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "peerDependencies": {
     "dshmarket": ">=1.73.0"
   },
